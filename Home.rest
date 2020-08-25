@@ -2,5 +2,5 @@ Welcome to the mkvbatchmultiplex wiki!
 
 In this wiki I will try to offer examples in a step by step manner.
 
-`Example 01 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-01>`
+`Example 01 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-01>`_
 will multiplex video and audio in an AVI container with external SRT subtitles.
