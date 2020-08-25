@@ -1,1 +1,6 @@
 Welcome to the mkvbatchmultiplex wiki!
+
+In this wiki I will try to offer examples in a step by step manner.
+
+The first example (:ref:`example-01`) will multiplex video and audio in an AVi format
+with external SRT subtitles.
