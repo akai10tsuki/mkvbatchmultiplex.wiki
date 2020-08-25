@@ -26,3 +26,25 @@ Directory list:
   |       Show Title - S01E05.srt
   |
   \---Season 01 MKV
+
+The source files are all in the same directory **Season 01** our destination
+directory will be **Season 01 MKV**.
+
+1. Start mkvtoolnix-gui and add the first AVI and SRT files.
+
+.. figure:: images/mkvtoolnix-gui-ex01-start.png
+
+2. Identify the language for the audio and subtitles.
+
+.. figure:: images/mkvtoolnix-gui-ex01-fixname.png
+
+3. Paste the command in MKVBatchMultiplex.
+4. In the message box you should see **'Command looks ok.'**.  This will show
+   after the program check the command line to have the expected format.
+5. Add the command to the Queue pushing **<Add Queue>** pushbutton.
+6. The push **<Start Worker>** to execute the job on Queue.
+7. The first time the worker is started the **Jobs Output** tab will be
+   activated.
+
+When you add the job to the Queue the job can be seen on the Jobs tab.  More
+than one job can be added then start the worker to execute then in sequence.
