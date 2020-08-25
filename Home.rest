@@ -2,5 +2,21 @@ Welcome to the mkvbatchmultiplex wiki!
 
 In this wiki I will try to offer examples in a step by step manner.
 
+When a command line is pasted the program will check the command for consistency
+The command line needs to have
+
+- --output clause
+- at least one one source that is a file name enclose in parenthesis
+- --track-order
+
+When generating the commands the first source file will be read.  The files are
+read according to the file extension.  Any other source read have to match this
+number of files.  And since the each source is read by the extension of the file
+sometimes is possible to have more than one type of source file in one
+directory.  This is not recommended if it is practical try to have one directory
+per file type.
+
 `Example 01 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-01>`_
 will multiplex video and audio in an AVI container with external SRT subtitles.
+In this example there are two different file types in one directory and we have
+2 sources AVI files and SRT files.

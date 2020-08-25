@@ -48,3 +48,82 @@ directory will be **Season 01 MKV**.
 
 When you add the job to the Queue the job can be seen on the Jobs tab.  More
 than one job can be added then start the worker to execute then in sequence.
+
+Directory listing after execution:
+
+.. code-block::
+
+  E:\EXAMPLE\TESTMEDIA\EXAMPLE 01 - AVI
+
+  +---Season 01
+  |       Show Title - S01E01.avi
+  |       Show Title - S01E01.mkv
+  |       Show Title - S01E01.srt
+  |       Show Title - S01E02.avi
+  |       Show Title - S01E02.mkv
+  |       Show Title - S01E02.srt
+  |       Show Title - S01E03.avi
+  |       Show Title - S01E03.mkv
+  |       Show Title - S01E03.srt
+  |       Show Title - S01E04.avi
+  |       Show Title - S01E04.mkv
+  |       Show Title - S01E04.srt
+  |       Show Title - S01E05.avi
+  |       Show Title - S01E05.mkv
+  |       Show Title - S01E05.srt
+  |
+  \---Season 01 MKV
+
+Here we see in the directory listing that the new MKV files are in the source
+directory this is because no destination directory was set.
+
+Now the program will be run with a new destination directory set.
+
+Select new destination directory:
+
+.. figure:: images/mkvtoolnix-gui-ex01-cli-newdirectory.png
+
+I executed two jobs the previous command and a new one with a different
+destination directory.
+
+Directory listing after execution:
+
+.. code-block::
+
+  E:\EXAMPLE\TESTMEDIA\EXAMPLE 01
+
+  +---Season 01
+  |       new-Show Title - S01E01.mkv
+  |       new-Show Title - S01E02.mkv
+  |       new-Show Title - S01E03.mkv
+  |       new-Show Title - S01E04.mkv
+  |       new-Show Title - S01E05.mkv
+  |       Show Title - S01E01.avi
+  |       Show Title - S01E01.mkv
+  |       Show Title - S01E01.srt
+  |       Show Title - S01E02.avi
+  |       Show Title - S01E02.mkv
+  |       Show Title - S01E02.srt
+  |       Show Title - S01E03.avi
+  |       Show Title - S01E03.mkv
+  |       Show Title - S01E03.srt
+  |       Show Title - S01E04.avi
+  |       Show Title - S01E04.mkv
+  |       Show Title - S01E04.srt
+  |       Show Title - S01E05.avi
+  |       Show Title - S01E05.mkv
+  |       Show Title - S01E05.srt
+  |
+  \---Season 01 MKV
+          Show Title - S01E01.mkv
+          Show Title - S01E02.mkv
+          Show Title - S01E03.mkv
+          Show Title - S01E04.mkv
+          Show Title - S01E05.mkv
+
+We see that in the new destination we have the new MKV files.  In the source we
+see duplicate number of MKV files.  Executing the first command without removing
+the result of the previous run will cause a name collision that is solved with
+a prefix. If a file with a prefix is found the program will serialize the prefix
+adding numbers new1, new2, ... newN.  The sources are never erased nor the
+destination file overwritten.
