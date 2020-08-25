@@ -1,0 +1,26 @@
+==========
+Example 01
+==========
+
+In this example we will work with AVI files and external SRT subtitles.
+
+Directory list:
+
+
+.. code-block::
+
+  E:\EXAMPLE\TESTMEDIA\EXAMPLE 01
+
+  +---Season 01
+  |       Show Title - S01E01.avi
+  |       Show Title - S01E01.srt
+  |       Show Title - S01E02.avi
+  |       Show Title - S01E02.srt
+  |       Show Title - S01E03.avi
+  |       Show Title - S01E03.srt
+  |       Show Title - S01E04.avi
+  |       Show Title - S01E04.srt
+  |       Show Title - S01E05.avi
+  |       Show Title - S01E05.srt
+  |
+  \---Season 01 MKV
