@@ -2,11 +2,11 @@ Welcome to the mkvbatchmultiplex wiki!
 
 In this wiki I will try to offer examples in a step by step manner.
 
-When a command line is pasted the program will check the command for consistency
-The command line needs to have
+When a command line is pasted the program will check the command for
+consistency. The command line needs to have:
 
 - --output clause
-- at least one one source that is a file name enclose in parenthesis
+- at least one one source, a file name enclose in parenthesis
 - --track-order
 
 When generating the commands the first source file will be read.  The files are
@@ -14,7 +14,34 @@ read according to the file extension.  Any other source read have to match this
 number of files.  And since the each source is read by the extension of the file
 sometimes is possible to have more than one type of source file in one
 directory.  This is not recommended if it is practical try to have one directory
-per file type.
+per file type.  When matching the different source files the names of the files
+are not used.  The order of the files read in natural sort order and the resulting
+order will be use for the match.
+
+Natural sort order:
+
+Directory files in alphabetical order:
+
+.. code-block::
+
+    File 1.mkv
+    File 10.mkv
+    File 2.mkv
+
+When read in natural sort order the list will be:
+
+.. code-block::
+
+    File 1.mkv
+    File 2.mkv
+    File 10.mkv
+
+File 2.mkv should be first because 2 is less than 10.
+
+The decision to make the program work with rather restrictive cases was always
+giving priority that if the conditions are met the resulting batch will give
+the expected results.  This way I usually check the first episode and if it is
+what I wanted the rest also will be.
 
 `Example 01 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-01>`_
 will multiplex video and audio in an AVI container with external SRT subtitles.
