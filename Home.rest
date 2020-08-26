@@ -38,8 +38,13 @@ When read in natural sort order the list will be:
 
 File 2.mkv should be first because 2 is less than 10.
 
+One condition that is not check is the time duration of the sources.  Any
+synchronization issues and tests are left to the user.  There are many times
+that timing issues can be corrected with mkvtoolnix-gui itself.  Is recommended
+to check that different work has been done using the same video source.
+
 The decision to make the program work with rather restrictive cases was always
-giving priority that if the conditions are met the resulting batch will give
+giving priority that when the conditions are met the resulting batch will give
 the expected results.  This way I usually check the first episode and if it is
 what I wanted the rest also will be.
 

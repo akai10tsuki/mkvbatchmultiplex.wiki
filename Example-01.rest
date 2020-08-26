@@ -4,7 +4,24 @@
 Example 01
 ==========
 
-In this example we will work with AVI files and external SRT subtitles.
+In this example we will work with:
+
+- Sources:
+
+  - AVI files with tracks:
+
+    1. Video - mpeg-4
+    2. Audio - und
+
+  - SRT subtitles in english
+
+- Result:
+
+  - MKV file with tracks:
+
+    1. Video - mpeg-4
+    2. Audio - jpn
+    3. Subtitle - eng
 
 Directory list:
 
@@ -38,16 +55,30 @@ directory will be **Season 01 MKV**.
 
 .. figure:: images/mkvtoolnix-gui-ex01-fixname.png
 
-3. Paste the command in MKVBatchMultiplex.
-4. In the message box you should see **'Command looks ok.'**.  This will show
-   after the program check the command line to have the expected format.
-5. Add the command to the Queue pushing **<Add Queue>** pushbutton.
-6. The push **<Start Worker>** to execute the job on Queue.
-7. The first time the worker is started the **Jobs Output** tab will be
-   activated.
+3. Select new destination directory.
+
+.. figure:: images/mkvtoolnix-gui-ex01-cli-newdirectory.png
+
+4. Copy the command to the clipboard.
+
+.. figure:: images/mkvtoolnix-gui-show-command-line.png
+.. figure:: images/mkvtoolnix-gui-copy-cli-to-clipboard.png
+
+5. Paste the command in MKVBatchMultiplex.  In the message box you should see
+   **'Command looks ok.'**.  This will show after the program check the command
+   line to have the expected format.
+
+.. figure:: images/MKVBatchMultiplex-paste-cli.png
+
+6. Add the command to the Queue pushing **<Add Queue>** pushbutton.
+
+7. The push **<Start Worker>** to execute the job on Queue. The first time the
+   worker is started the **Jobs Output** tab will be activated.
+
+.. figure:: images/MKVBatchMultiplex-ex01-jobs-output.png
 
 When you add the job to the Queue the job can be seen on the Jobs tab.  More
-than one job can be added then start the worker to execute then in sequence.
+than one job can be added and then start the worker to execute them in sequence.
 
 Directory listing after execution:
 
@@ -73,18 +104,17 @@ Directory listing after execution:
   |       Show Title - S01E05.srt
   |
   \---Season 01 MKV
+          Show Title - S01E01.mkv
+          Show Title - S01E02.mkv
+          Show Title - S01E03.mkv
+          Show Title - S01E04.mkv
+          Show Title - S01E05.mkv
 
-Here we see in the directory listing that the new MKV files are in the source
-directory this is because no destination directory was set.
-
-Now the program will be run with a new destination directory set.
-
-Select new destination directory:
-
-.. figure:: images/mkvtoolnix-gui-ex01-cli-newdirectory.png
-
-I executed two jobs the previous command and a new one with a different
+Here we see in the directory listing that the new MKV files are in the
 destination directory.
+
+I executed two jobs the of the command using the default destination directory
+and one with a different destination directory.
 
 Directory listing after execution:
 
