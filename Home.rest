@@ -48,6 +48,9 @@ giving priority that when the conditions are met the resulting batch will give
 the expected results.  This way I usually check the first episode and if it is
 what I wanted the rest also will be.
 
+Examples:
+=========
+
 `Example 01 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-01>`_
 will multiplex video and audio in an AVI container with external SRT subtitles.
 In this example there are two different file types in one directory and we have
@@ -60,3 +63,8 @@ subtitles. The source files are in different directories.
 `Example 03 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-03>`_
 will multiplex video, audio and subs in MKV containers.  Both sources are MKV
 files.  The subs we want to copy use attached fonts in the second source MKV.
+
+Troubleshooting:
+================
+
+TODO.
