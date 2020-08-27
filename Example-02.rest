@@ -15,7 +15,7 @@ In this example we will work with:
     1. Video - mpeg-4
     2. Audio - mp3 - jpn
 
-  - SRT subtitles in english
+  - SubstationAlpha (SSA|ASS) subtitles in english
 
 - Result:
 
@@ -23,7 +23,7 @@ In this example we will work with:
 
     1. Video - mpeg-4
     2. Audio - mp3 - jpn
-    3. Subtitle - ass - eng - default track
+    3. Subtitle - SubstationAlpha - eng - default track
     4. Subtitle - srt - eng
 
 Directory list:
