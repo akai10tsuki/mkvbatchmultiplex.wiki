@@ -1,0 +1,121 @@
+.. _example-03:
+
+==========
+Example 03
+==========
+
+In this example we have:
+
+In this example we will work with:
+
+- Sources:
+
+  - MKV files with tracks:
+
+    1. Video - mpeg-4 AVC
+    2. Audio - aac - jpn
+    3. Subtitle - SubstationAlpha - eng
+
+  - MKV files with tracks:
+
+    1. Video - mpeg-4 AVC
+    2. Audio - aac - jpn
+    3. Subtitle - SubstationAlpha - eng
+    4. Attachments - 4 fonts
+
+- Result:
+
+  - MKV file with tracks:
+
+    1. Video - mpeg-4 AVD
+    2. Audio - acc - jpn
+    3. Subtitle - SubstationAlpha - eng - default track
+    4. Subtitle - SubstationAlpha - eng
+    5. Attachments - four fonts  (This is not really a track)
+
+    The fonts are used by the subtitle that we want to copy.
+
+Directory list:
+
+.. code-block::
+
+  E:\EXAMPLE\TESTMEDIA\EXAMPLE 03
+
+  +---Season 01
+  |       Show Title - S01E01.mkv
+  |       Show Title - S01E02.mkv
+  |       Show Title - S01E03.mkv
+  |       Show Title - S01E04.mkv
+  |       Show Title - S01E05.mkv
+  |
+  +---Season 01 Dest
+  \---Season 01 Subs
+          [Other Group] Show Title - S01E01.mkv
+          [Other Group] Show Title - S01E02.mkv
+          [Other Group] Show Title - S01E03.mkv
+          [Other Group] Show Title - S01E04.mkv
+          [Other Group] Show Title - S01E05.mkv
+
+The source files are in different directories **Season 01** and
+**Season 01 Subs** the destination directory is **Season 01 Dest**.
+
+1. Start mkvtoolnix-gui and add the source files.
+
+.. figure:: images/mkvtoolnix-gui-ex03-start.png
+
+2. Drag the tracks of the SubstationAlpha subtitle to the position 3.  Since the
+   subtitle ends in ENG.ass the language is set automatically.  Set the track
+   to be the default.
+
+.. figure:: images/mkvtoolnix-gui-ex03-reorder-default.png
+
+3. Here is the verification of the attachments.
+
+.. figure:: images/mkvtoolnix-gui-ex03-startattachments.png
+
+3. Select a new destination directory in this case **Season 01 Dest**.
+
+4. Copy and paste the command in MKVBatchMultiplex and push **<Add Queue>**
+
+5. Push **<Start Worker>**.
+
+.. figure:: images/MKVBatchMultiplex-ex03-jobs-output.png
+
+Directory listing after execution:
+
+.. code-block::
+
+  E:\EXAMPLE\TESTMEDIA\EXAMPLE 03
+
+  +---Season 01
+  |       Show Title - S01E01.mkv
+  |       Show Title - S01E02.mkv
+  |       Show Title - S01E03.mkv
+  |       Show Title - S01E04.mkv
+  |       Show Title - S01E05.mkv
+  |
+  +---Season 01 Dest
+  |       Show Title - S01E01.mkv
+  |       Show Title - S01E02.mkv
+  |       Show Title - S01E03.mkv
+  |       Show Title - S01E04.mkv
+  |       Show Title - S01E05.mkv
+  |
+  \---Season 01 Subs
+          [Other Group] Show Title - S01E01.mkv
+          [Other Group] Show Title - S01E02.mkv
+          [Other Group] Show Title - S01E03.mkv
+          [Other Group] Show Title - S01E04.mkv
+          [Other Group] Show Title - S01E05.mkv
+
+Loading the first file in mkvtoolnix-gui we see the expected output:
+
+.. figure:: images/mkvtoolnix-gui-ex03-result01.png
+
+Looking in the attachments tab we see the fonts:
+
+.. figure:: images/mkvtoolnix-gui-ex03-result01attachments.png
+
+The attachments of the \[Other Group\] files are copied to the output file
+by default.  If the attachments are not needed the can be deselected and they
+will not be copied.

@@ -52,3 +52,11 @@ what I wanted the rest also will be.
 will multiplex video and audio in an AVI container with external SRT subtitles.
 In this example there are two different file types in one directory and we have
 2 sources AVI files and SRT files.
+
+`Example 02 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-02>`_
+will multiplex video and audio in a MKV container with external SubstationAlpha
+subtitles. The source files are in different directories.
+
+`Example 03 <https://github.com/akai10tsuki/mkvbatchmultiplex/wiki/Example-03>`_
+will multiplex video, audio and subs in MKV containers.  Both sources are MKV
+files.  The subs we want to copy use attached fonts in the second source MKV.
