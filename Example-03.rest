@@ -67,7 +67,7 @@ The source files are in different directories **Season 01** and
    subtitle ends in ENG.ass the language is set automatically.  Set the track
    to be the default.
 
-.. figure:: images/mkvtoolnix-gui-ex03-reorder-default.png
+.. figure:: images/mkvtoolnix-gui-ex03-reorder.png
 
 3. Here is the verification of the attachments.
 
